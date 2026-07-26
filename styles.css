@@ -1,0 +1,133 @@
+
+body {
+    margin: 0;
+    text-align: center;
+    font-family: "Yanone Kaffeesatz", sans-serif;
+    
+   
+}
+
+#hero {
+    
+    color: white;
+    padding: 200px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 0px;
+    background-image: url("images/mission.jpg");
+    background-size: cover;
+    background-position: center;
+    
+    
+
+}
+
+#textbox h1 {
+    background-color: #ff4d6d;
+    padding: 10px 10px;
+    border-radius: 50px;
+    text-shadow: 0 0 5px black;
+    
+    
+    
+}
+
+#yum {
+    border-radius: 50%;
+}
+
+#alamo {
+    border-radius: 50%;
+}
+
+#fiesta {
+    border-radius: 50%;
+}
+
+#textbox h2 {
+    background-color: #087e8b;
+    padding: 10px 10px;
+    
+    
+    
+    
+}
+
+.things {
+    background: #a01a7d;
+    background-size: cover;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    font-size:x-large;
+    font-weight: 800;
+    font-style: bold;
+    color: rgb(204, 224, 224);
+}
+
+.activities {
+    background: #a01a7d;
+    background-size: cover;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: none;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-content: space-between;
+    text-align: center;
+    text-shadow: 0 0 1 black;
+
+    
+}
+
+p {
+    padding: 20px;
+}
+
+
+img {
+    width: 100px;
+    height: 100px;
+
+}
+
+
+.avatar {
+    width: 200px;
+    height: 300px;
+    
+}
+
+.card {
+    width: 600px;
+    height: 300px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2px 2px 2px 2px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    background: #001524;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+    
+    
+    
+}
+
+
+
+.card h3 {
+    font-size: xx-large;
+}
+
+.card p {
+    font-size: large;
+}
+
+.card h4 {
+    font-size: larger;
+}
